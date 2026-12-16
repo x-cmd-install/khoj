@@ -38,22 +38,22 @@ Total: **90,615** lines of code across **409** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 38,443 · **Forks**: 2,596 · **Open issues**: 622 · **Contributors**: 72
+- **Stars**: 38,454 · **Forks**: 2,595 · **Open issues**: 622 · **Contributors**: 72
 
 ## Totals (cumulative)
 
-- **Releases**: 173 · **Merged PRs**: 500 · **Open PRs**: 72 · **Closed issues**: 508 · **Open issues**: 114 · **Commits**: 5180
+- **Releases**: 173 · **Merged PRs**: 500 · **Open PRs**: 70 · **Closed issues**: 508 · **Open issues**: 114 · **Commits**: 5180
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 12 | 0 | 4 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 22 | 0 | 5 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 33 | 0 | 10 | 0 |
-| last180d | 2026-06-18 | 0 | 3 | 56 | 5 | 34 | 12 |
-| 360d | 2025-12-20 | 6 | 16 | 70 | 21 | 47 | 61 |
-| last720d | 2024-12-25 | 61 | 72 | 72 | 83 | 78 | 982 |
+| 30d | 2026-11-16 | 0 | 0 | 10 | 0 | 4 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 20 | 0 | 5 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 31 | 0 | 10 | 0 |
+| last180d | 2026-06-19 | 0 | 3 | 54 | 5 | 34 | 12 |
+| 360d | 2025-12-21 | 6 | 16 | 68 | 21 | 47 | 61 |
+| last720d | 2024-12-26 | 61 | 72 | 70 | 83 | 78 | 982 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for khoj lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:42:50Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:17:16Z._
