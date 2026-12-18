@@ -14,15 +14,15 @@ x install khoj
 
 ## Code insight
 
-Total: **90,615** lines of code across **409** files in the top 5 languages.
+Total: **90,863** lines of code across **410** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 33,243 | 2,912 | 6,131 | 252 |
-| Tsx | 17,524 | 233 | 1,485 | 81 |
+| Python | 33,455 | 2,944 | 6,177 | 253 |
+| Tsx | 17,531 | 233 | 1,485 | 81 |
 | Svg | 11,340 | 16 | 3 | 34 |
 | JavaScript | 10,934 | 2,103 | 611 | 20 |
-| TypeScript | 6,693 | 631 | 649 | 22 |
+| TypeScript | 6,692 | 631 | 649 | 22 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **90,615** lines of code across **409** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.0.0-beta.28` (2026-03-26)
-- **Last commit**: 2026-08-02
+- **Last commit**: 2026-12-18
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 38,454 · **Forks**: 2,595 · **Open issues**: 622 · **Contributors**: 72
+- **Stars**: 38,477 · **Forks**: 2,601 · **Open issues**: 632 · **Contributors**: 85
 
 ## Totals (cumulative)
 
-- **Releases**: 173 · **Merged PRs**: 500 · **Open PRs**: 70 · **Closed issues**: 508 · **Open issues**: 114 · **Commits**: 5180
+- **Releases**: 173 · **Merged PRs**: 519 · **Open PRs**: 33 · **Closed issues**: 603 · **Open issues**: 29 · **Commits**: 5199
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 10 | 0 | 4 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 20 | 0 | 5 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 31 | 0 | 10 | 0 |
-| last180d | 2026-06-19 | 0 | 3 | 54 | 5 | 34 | 12 |
-| 360d | 2025-12-21 | 6 | 16 | 68 | 21 | 47 | 61 |
-| last720d | 2024-12-26 | 61 | 72 | 70 | 83 | 78 | 982 |
+| 30d | 2026-11-18 | 0 | 9 | 4 | 10 | 3 | 19 |
+| last60d | 2026-10-19 | 0 | 9 | 11 | 11 | 4 | 19 |
+| 90d | 2026-09-19 | 0 | 13 | 16 | 15 | 5 | 19 |
+| last180d | 2026-06-21 | 0 | 21 | 25 | 37 | 12 | 31 |
+| 360d | 2025-12-23 | 6 | 34 | 33 | 63 | 15 | 80 |
+| last720d | 2024-12-28 | 61 | 91 | 33 | 147 | 24 | 993 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for khoj lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:17:16Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:57:50Z._
