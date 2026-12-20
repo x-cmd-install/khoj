@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.
+Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)
 
 [![x-cmd/install — khoj Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/khoj.svg?lang=zh)](https://x-cmd.com/install/khoj)
 
@@ -14,15 +14,15 @@ x install khoj
 
 ## 代码洞察
 
-合计: **90,863** 行代码（覆盖前 5 种语言、共 **410** 个文件）。
+合计: **92,396** 行代码（覆盖前 5 种语言、共 **417** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 33,455 | 2,944 | 6,177 | 253 |
-| Tsx | 17,531 | 233 | 1,485 | 81 |
+| Python | 35,019 | 3,142 | 6,647 | 262 |
+| Tsx | 17,425 | 227 | 1,466 | 79 |
 | Svg | 11,340 | 16 | 3 | 34 |
-| JavaScript | 10,934 | 2,103 | 611 | 20 |
-| TypeScript | 6,692 | 631 | 649 | 22 |
+| JavaScript | 10,942 | 2,104 | 613 | 20 |
+| TypeScript | 6,713 | 634 | 652 | 22 |
 
 ## 源代码
 
@@ -33,27 +33,27 @@ x install khoj
 ## 发布
 
 - **最新版本**: `2.0.0-beta.28` (2026-03-26)
-- **最近提交**: 2026-12-18
+- **最近提交**: 2026-12-20
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 38,488 · **Fork**: 2,609 · **开放 issue**: 630 · **贡献者**: 85
+- **Star**: 38,499 · **Fork**: 2,609 · **开放 issue**: 630 · **贡献者**: 94
 
 ## 累计统计
 
-- **发布数**: 173 · **已合并 PR**: 519 · **开放 PR**: 37 · **已关闭 issue**: 601 · **开放 issue**: 29 · **提交数**: 5199
+- **发布数**: 173 · **已合并 PR**: 533 · **开放 PR**: 0 · **已关闭 issue**: 623 · **开放 issue**: 7 · **提交数**: 5263
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 9 | 8 | 8 | 3 | 19 |
-| last60d | 2026-10-20 | 0 | 9 | 15 | 10 | 4 | 19 |
-| 90d | 2026-09-20 | 0 | 13 | 20 | 14 | 5 | 19 |
-| last180d | 2026-06-22 | 0 | 21 | 29 | 36 | 12 | 31 |
-| 360d | 2025-12-24 | 6 | 34 | 37 | 62 | 15 | 80 |
-| last720d | 2024-12-29 | 61 | 90 | 37 | 145 | 24 | 993 |
+| 30d | 2026-11-20 | 0 | 15 | 0 | 10 | 0 | 83 |
+| last60d | 2026-10-21 | 0 | 15 | 0 | 12 | 1 | 83 |
+| 90d | 2026-09-21 | 0 | 21 | 0 | 17 | 1 | 83 |
+| last180d | 2026-06-23 | 0 | 32 | 0 | 45 | 2 | 85 |
+| 360d | 2025-12-25 | 6 | 48 | 0 | 74 | 2 | 134 |
+| last720d | 2024-12-30 | 60 | 104 | 0 | 159 | 4 | 1052 |
 
 ## Release 资产
 
@@ -72,4 +72,4 @@ khoj 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T06:11:10Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:43:09Z._
