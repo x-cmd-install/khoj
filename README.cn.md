@@ -14,11 +14,11 @@ x install khoj
 
 ## 代码洞察
 
-合计: **92,396** 行代码（覆盖前 5 种语言、共 **417** 个文件）。
+合计: **92,456** 行代码（覆盖前 5 种语言、共 **417** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 35,019 | 3,142 | 6,647 | 262 |
+| Python | 35,077 | 3,145 | 6,652 | 262 |
 | Tsx | 17,425 | 227 | 1,466 | 79 |
 | Svg | 11,340 | 16 | 3 | 34 |
 | JavaScript | 10,942 | 2,104 | 613 | 20 |
@@ -32,36 +32,36 @@ x install khoj
 
 ## 发布
 
-- **最新版本**: `2.0.0-beta.28` (2026-03-26)
+- **最新版本**: `2.0.0` (2026-12-20)
 - **最近提交**: 2026-12-20
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 38,499 · **Fork**: 2,609 · **开放 issue**: 630 · **贡献者**: 94
+- **Star**: 38,507 · **Fork**: 2,609 · **开放 issue**: 632 · **贡献者**: 93
 
 ## 累计统计
 
-- **发布数**: 173 · **已合并 PR**: 533 · **开放 PR**: 0 · **已关闭 issue**: 623 · **开放 issue**: 7 · **提交数**: 5263
+- **发布数**: 174 · **已合并 PR**: 533 · **开放 PR**: 0 · **已关闭 issue**: 628 · **开放 issue**: 4 · **提交数**: 5267
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 15 | 0 | 10 | 0 | 83 |
-| last60d | 2026-10-21 | 0 | 15 | 0 | 12 | 1 | 83 |
-| 90d | 2026-09-21 | 0 | 21 | 0 | 17 | 1 | 83 |
-| last180d | 2026-06-23 | 0 | 32 | 0 | 45 | 2 | 85 |
-| 360d | 2025-12-25 | 6 | 48 | 0 | 74 | 2 | 134 |
-| last720d | 2024-12-30 | 60 | 104 | 0 | 159 | 4 | 1052 |
+| 30d | 2026-11-21 | 1 | 15 | 0 | 11 | 1 | 83 |
+| last60d | 2026-10-22 | 1 | 15 | 0 | 14 | 1 | 83 |
+| 90d | 2026-09-22 | 1 | 21 | 0 | 19 | 1 | 83 |
+| last180d | 2026-06-24 | 1 | 30 | 0 | 47 | 2 | 85 |
+| 360d | 2025-12-26 | 7 | 48 | 0 | 76 | 2 | 134 |
+| last720d | 2024-12-31 | 61 | 104 | 0 | 162 | 3 | 1054 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [main.js](https://github.com/khoj-ai/khoj/releases/download/2.0.0-beta.28/main.js) | 243.2 KiB | `other` |
-| [manifest.json](https://github.com/khoj-ai/khoj/releases/download/2.0.0-beta.28/manifest.json) | 222 B | `other` |
-| [styles.css](https://github.com/khoj-ai/khoj/releases/download/2.0.0-beta.28/styles.css) | 44.9 KiB | `other` |
+| [main.js](https://github.com/khoj-ai/khoj/releases/download/2.0.0/main.js) | 278.2 KiB | `other` |
+| [manifest.json](https://github.com/khoj-ai/khoj/releases/download/2.0.0/manifest.json) | 214 B | `other` |
+| [styles.css](https://github.com/khoj-ai/khoj/releases/download/2.0.0/styles.css) | 44.9 KiB | `other` |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ khoj 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:43:09Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:38:12Z._
