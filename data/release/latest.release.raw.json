@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 284912,
       "digest": "sha256:bf7310d5d785529a4e12b4e588933ecf9679ac63a4574df31ac3ae53ef4c0d40",
-      "download_count": 41,
+      "download_count": 54,
       "created_at": "2026-12-20T06:52:25Z",
       "updated_at": "2026-12-20T06:52:26Z",
       "browser_download_url": "https://github.com/khoj-ai/khoj/releases/download/2.0.0/main.js"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 214,
       "digest": "sha256:eab7f06cadf529c8fc8f76a2bad6382d8c529856017dc94aee2a3af77a341e6b",
-      "download_count": 56,
+      "download_count": 65,
       "created_at": "2026-12-20T06:52:25Z",
       "updated_at": "2026-12-20T06:52:26Z",
       "browser_download_url": "https://github.com/khoj-ai/khoj/releases/download/2.0.0/manifest.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 45954,
       "digest": "sha256:7511e1dfde97c547d215dd300fed8a71ee12daa871067aa99654a72122fd923f",
-      "download_count": 30,
+      "download_count": 36,
       "created_at": "2026-12-20T06:52:25Z",
       "updated_at": "2026-12-20T06:52:26Z",
       "browser_download_url": "https://github.com/khoj-ai/khoj/releases/download/2.0.0/styles.css"
